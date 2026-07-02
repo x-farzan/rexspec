@@ -1,0 +1,11 @@
+{
+  "n": 51,
+  "overlap_violations": 0,
+  "spec_leaks": 0,
+  "recurring_patterns": 137,
+  "ambiguous_patterns": 132,
+  "ambiguous_rate": 0.9635036496350365,
+  "global_key_reward": 0.10276221599751012,
+  "distinct_dialects": 51,
+  "distinct_rate": 1.0
+}

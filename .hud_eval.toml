@@ -1,0 +1,25 @@
+# HUD eval configuration for the rexspec taskset.
+# Command-line arguments override these settings. Uncomment to change defaults.
+
+[eval]
+# all = false           # run all tasks instead of just 1
+# max_concurrent = 20
+# max_steps = 50        # generous: the bottleneck should be correctness, not steps
+# group_size = 3        # rollouts per task (for strict best@k)
+# task_ids = ["hard-5000001", "0"]   # slugs or 0-based indices
+# gateway = false       # route LLM API calls through the HUD gateway
+# runtime = "local"     # local, hud, or tcp://host:port
+# remote = false        # run the whole rollout remotely on HUD
+
+[claude]
+# model = "claude-sonnet-4-6"
+# max_tokens = 16384
+
+[openai]
+# model = "gpt-5.5"
+# temperature = 0.0
+# max_output_tokens = 4096
+
+[openai_compatible]
+# base_url = "http://localhost:8000/v1"
+# model = "my-model"

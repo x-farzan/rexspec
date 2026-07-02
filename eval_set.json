@@ -1,0 +1,208 @@
+{
+  "instances": [
+    {
+      "seed": 5000000,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000001,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000002,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000003,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000004,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000007,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000008,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000011,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000013,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000014,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000017,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000021,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000022,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000023,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000024,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000025,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000026,
+      "difficulty": "easy"
+    },
+    {
+      "seed": 5000000,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000002,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000003,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000004,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000005,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000007,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000009,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000011,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000012,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000013,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000016,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000017,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000018,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000019,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000020,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000021,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000023,
+      "difficulty": "medium"
+    },
+    {
+      "seed": 5000002,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000003,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000005,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000007,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000014,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000017,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000020,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000023,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000025,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000027,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000028,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000029,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000030,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000032,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000033,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000035,
+      "difficulty": "hard"
+    },
+    {
+      "seed": 5000037,
+      "difficulty": "hard"
+    }
+  ]
+}
